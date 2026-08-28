@@ -3,6 +3,6 @@
 | Name | Usage
 |-----|-----|
 | [information_schema_catalog_name](information_schema_fields#information_schema_catalog_name) | a table that always contains one row and one column containing the name of the database |
-| [administrable_role_​authorizations](information_schema_fields#administrable_role_authorizations) | list of roles that the current user has the admin option for |
+| [administrable_role_​authorizations](information_schema_fields#administrable_role_authorizations) | list of roles that the current user can use |
 
 
