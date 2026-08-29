@@ -4,5 +4,6 @@
 |-----|-----|
 | [information_schema_catalog_name](information_schema_fields#information_schema_catalog_name) | a table that always contains one row and one column containing the name of the database |
 | [administrable_role_​authorizations](information_schema_fields#administrable_role_authorizations) | list of roles that the current user has admin option for |
+| [applicable_roles](information_schema_fields#applicable_roles) | list of roles the the current user can use |
 
 
