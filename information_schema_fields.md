@@ -8,6 +8,13 @@
 ### administrable_role_​authorizations
 | Name | Usage |
 |---|---|
-| grantee | name of iser who granted this role to the current user |
-| role_name | name of the role the current user can use |
+| grantee | name of user who granted this role to the current user |
+| role_name | name of the role |
+| is_grantable | whether the current user can grant this role to others |
+
+### applicable_roles
+| Name | Usage |
+|---|---|
+| grantee | name of user who granted this role to the current user |
+| role_name | name of the role |
 | is_grantable | whether the current user can grant this role to others |
