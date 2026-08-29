@@ -3,7 +3,7 @@
 ### information_schema_catalog_name
 | Name | Usage |
 |---|---|
-| catalog_name | Name of the database |
+| catalog_name | name of the database |
 
 ### administrable_role_​authorizations
 | Name | Usage |
@@ -18,3 +18,38 @@
 | grantee | name of user who granted this role to the current user |
 | role_name | name of the role |
 | is_grantable | whether the current user can grant this role to others |
+
+### attributes
+| Name | Usage |
+|---|---|
+| udt_catalog | name of the database containing the definition of the type |
+| udt_schema | name of schema containing the definition of the type |
+| udt_name | name of the type |
+| attribute_name | name of the attribute |
+| ordinal_position | position of the attribute within the datatype definition |
+| attribute_default | default value of the attribute |
+| is_nullable | whether the attribute is nullable |
+| data_type | datatype of the attribute |
+| character_maximum_length | for string types maximum length in characters |
+| character_octet_length | for string type maximum length in bytes |
+| character_set_catalog | for character types the name of the database where the character set is defined |
+| character_set_schema | for character types the name of the schema where the character set is defined |
+| character_set_name | for character types the name of the character set |
+| collation_catalog | name of the database where the collation is defined |
+| collation_schema | name of the schema where the collation is defined |
+| collation_name | name of the collation |
+| numeric_precision | for numeric types the number of significant digits of the attribute |
+| numeric_precision_radix | for numeric types indicates the base used for precision and scale |
+| numeric_scale | for numeric types the number of digits right to decimal point |
+| datetime_precision | for time and timestamp types the number of digits in fractions of second |
+| interval_type | for interval types contains interval specification |
+| interval_precision | for interval types the number of digits in fractions of second |
+| attribute_udt_catalog | name of the database containing definition of the attribute datatype |
+| attribute_udt_schema | name of the schema containing definition of the attribute datatype |
+| attribute_udt_name | name of the datatype of the attribute |
+| scope_catalog | ??? |
+| scope_schema | ??? |
+| scope_name | ??? |
+| maximum_cardinality | ??? |
+| dtd_identifier | some kind of datatype identifier |
+| is_derived_reference_attribute | ??? |
