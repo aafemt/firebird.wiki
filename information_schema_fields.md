@@ -65,3 +65,13 @@
 | default_collate_catalog | name of database containing default collation of the character set |
 | default_collate_schema | name of schema containing default collation of the character set |
 | default_collate_name | name of default collation of the character set |
+
+### check_constraint_routine_usage
+| Name | Usage |
+|---|---|
+| constraint_catalog | name of database containing the constraint |
+| constraint_schema | name of schema containing the constraint |
+| constraint_name | name of constraint |
+| specific_catalog | name of database containing the function |
+| specific_schema | name of schema containing the function |
+| specific_name |  name of function |
