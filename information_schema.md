@@ -6,5 +6,5 @@
 | [administrable_role_​authorizations](information_schema_fields#administrable_role_authorizations) | list of roles that the current user has admin option for |
 | [applicable_roles](information_schema_fields#applicable_roles) | list of roles the the current user can use |
 | [attributes](information_schema_fields#attributes) | list of attributes of composite data types |
-
+| [character_sets](information_schema_fields#character_sets) | List of characters set available in current database |
 
