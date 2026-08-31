@@ -53,3 +53,15 @@
 | maximum_cardinality | ??? |
 | dtd_identifier | some kind of datatype identifier |
 | is_derived_reference_attribute | ??? |
+
+### character_sets
+| Name | Usage |
+|---|---|
+| character_set_catalog | name of database containing the definition of the character set |
+| character_set_schema | name of schema containing the definition of the character set |
+| character_set_name | name of the character set |
+| character_repertoire | name of repertoire of the character set |
+| form_of_use | encoding of the repertoire |
+| default_collate_catalog | name of database containing default collation of the character set |
+| default_collate_schema | name of schema containing default collation of the character set |
+| default_collate_name | name of default collation of the character set |
