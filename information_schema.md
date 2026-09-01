@@ -12,3 +12,4 @@
 | [collations](information_schema_fields#collations) | list of collations |
 | [collation_character_set_​applicability](information_schema_fields#collation_character_set_​applicability) | identifies which character set collations are applied to |
 | [column_column_usage](information_schema_fields#column_column_usage) | list of fields used by calculated fields |
+| [column_domain_usage](information_schema_fields#column_domain_usage) | identifies usage of domains by fields in tables and views |
