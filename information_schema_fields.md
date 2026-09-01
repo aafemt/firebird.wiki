@@ -91,3 +91,13 @@
 | collation_schema | name of schema containing the collation |
 | collation_name | name of the collation |
 | pad_attribute | PAD SPACE or NO PAD |
+
+### collation_character_set_​applicability
+| Name | Usage |
+|---|---|
+| collation_catalog | name of database containing the collation |
+| collation_schema | name of schema containing the collation |
+| collation_name | name of the collation |
+| character_set_catalog | name of database containing the character set |
+| character_set_schema | name of schema containing the character set |
+| character_set_name | name of the character set |
