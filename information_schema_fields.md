@@ -83,3 +83,11 @@
 | constraint_schema | name of schema containing the constraint |
 | constraint_name | name of the constraint |
 | check_clause | the check expression |
+
+### collations
+| Name | Usage |
+|---|---|
+| collation_catalog | name of database containing the collation |
+| collation_schema | name of schema containing the collation |
+| collation_name | name of the collation |
+| pad_attribute | PAD SPACE or NO PAD |
