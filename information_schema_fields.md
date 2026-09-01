@@ -110,3 +110,14 @@
 | table_name | name of the table |
 | column_name | name of base field the calculated field depends on |
 | dependent_column | name of the calculated field |
+
+### column_domain_usage
+| Name | Usage |
+|---|---|
+| domain_catalog | name of database containing the domain |
+| domain_schema | name of schema containing the domain |
+| domain_name | name of the domain |
+| table_catalog | name of database containing the domain |
+| table_schema | name of schema containing the domain |
+| table_name | name of the table |
+| column_name | name of the column |
