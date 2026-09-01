@@ -101,3 +101,12 @@
 | character_set_catalog | name of database containing the character set |
 | character_set_schema | name of schema containing the character set |
 | character_set_name | name of the character set |
+
+### column_column_usage
+| Name | Usage |
+|---|---|
+| table_catalog | name of database containing the table |
+| table_schema | name of schema containing the table |
+| table_name | name of the table |
+| column_name | name of base field the calculated field depends on |
+| dependent_column | name of the calculated field |
