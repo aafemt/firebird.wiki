@@ -10,3 +10,4 @@
 | [check_constraint_routine_usage](information_schema_fields#check_constraint_routine_usage) | identifies routines used by check constraints |
 | [check_constraints](information_schema_fields#check_constraints) | list of check constraints |
 | [collations](information_schema_fields#collations) | list of collations |
+| [collation_character_set_​applicability](information_schema_fields#collation_character_set_​applicability) | identifies which character set collations are applied to |
