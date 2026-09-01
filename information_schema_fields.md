@@ -75,3 +75,11 @@
 | specific_catalog | name of database containing the function |
 | specific_schema | name of schema containing the function |
 | specific_name |  name of function |
+
+### check_constraints
+| Name | Usage |
+|---|---|
+| constraint_catalog | name of database containing the constraint |
+| constraint_schema | name of schema containing the constraint |
+| constraint_name | name of the constraint |
+| check_clause | the check expression |
