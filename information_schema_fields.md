@@ -121,3 +121,13 @@
 | table_schema | name of schema containing the domain |
 | table_name | name of the table |
 | column_name | name of the column |
+
+### column_options
+| Name | Usage |
+|---|---|
+| table_catalog | name of database containing the foreign table |
+| table_schema | name of schema containing the foreign table |
+| table_name | name of the foreign table |
+| column_name | name of the column |
+| option_name | name of the option |
+| option_value | value of the option |
