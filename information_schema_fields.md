@@ -131,3 +131,15 @@
 | column_name | name of the column |
 | option_name | name of the option |
 | option_value | value of the option |
+
+### column_privileges
+| Name | Usage |
+|---|---|
+| grantor | name of user that granted the privilege |
+| grantee | name of user or role that the privilege was granted to |
+| table_catalog | name of database containing the table |
+| table_schema | name of schema containing the table |
+| table_name | name of the table that the column belongs to |
+| column_name | name of the column |
+| privilege_type | type of the privilege |
+| is_grantable | if the user can grant that privilege to others |
