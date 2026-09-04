@@ -143,3 +143,14 @@
 | column_name | name of the column |
 | privilege_type | type of the privilege |
 | is_grantable | if the user can grant that privilege to others |
+
+### column_udt_usage
+| Name | Usage |
+|---|---|
+| udt_catalog | name of database containing the user-defined type |
+| udt_schema| name of schema containing the user-defined type |
+| udt_name | name of the user-defined type |
+| table_catalog | name of database containing the table |
+| table_schema | name of schema containing the table |
+| table_name | name of the table |
+| column_name | name of the column |
