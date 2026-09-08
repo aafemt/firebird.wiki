@@ -16,3 +16,4 @@
 | [column_options](information_schema_fields#column_options) | options defined for foreign table columns |
 | [column_privileges](information_schema_fields#column_privileges) | list of columns which current user is granted access to |
 | [column_udt_usage](information_schema_fields#column_udt_usage) | list of columns using user-defined types owned by the current user |
+| [columns](information_schema_fields#columns) | list of all columns in tables and views |
