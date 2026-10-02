@@ -38,6 +38,7 @@
 | [role_table_grants](information_schema_fields#role_table_grants) | list of all privileges  granted on tables or views where the grantor or grantee is a currently enabled role |
 | [role_udt_grants](information_schema_fields#role_udt_grants) | list of all privileges granted on user-defined type where the grantor or grantee is a currently enabled role |
 | [role_usage_grants](information_schema_fields#role_usage_grants) | list of all USAGE privileges where the grantor or grantee is a currently enabled role |
+| [routine_columns](information_schema_fields#routine_columns) | list of columns returned by table-value functions (MS only) |
 | [routine_column_usage](information_schema_fields#routine_column_usage) | list of columns used by routines |
 | [routine_privileges](information_schema_fields#routine_privileges) | list of privileges granted on routines |
 | [routine_routine_usage](information_schema_fields#routine_routine_usage) | list of routines that are used by other routines |
