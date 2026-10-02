@@ -391,7 +391,7 @@
 | ordinal_position | position of the parameter (starting at 1) |
 | parameter_mode | IN for input parameters, OUT for output parameters and INOUT for both |
 | is_result | YES for function's result |
-| as_locator | ??? |
+| as_locator | YES if declared as locator |
 | parameter_name | name of the parameter |
 | data_type | name of datatype of the parameter |
 | character_maximum_length | maximum possible length in characters for character types |
@@ -408,9 +408,9 @@
 | datetime_precision | for time and timestamp types the number of digits in fractions of second |
 | interval_type | for interval types contains interval specification |
 | interval_precision | for interval types the number of digits in fractions of second |
-| udt_catalog | name of database containing the user-defined type |
-| udt_schema| name of schema containing the user-defined type |
-| udt_name | name of the user-defined type |
+| user_defined_type_catalog (udt_catalog in PG) | name of database containing the user-defined type |
+| user_defined_type_schema (udt_schema in PG) | name of schema containing the user-defined type |
+| user_defined_type_name (udt_name in PG) | name of the user-defined type |
 | scope_catalog | ??? |
 | scope_schema | ??? |
 | scope_name | ??? |
@@ -492,6 +492,35 @@
 | privilege_type | always USAGE |
 | is_grantable | if the user can grant that privilege to others |
 
+### routine_columns
+| Name | Usage |
+|---|---|
+| table_catalog | name of database containing the table-value function |
+| table_schema | name of schema containing the table-value function |
+| table_name | name of the table-value function |
+| column_name | name of the column |
+| ordinal_position | position of the column in the table |
+| column_default | default expression of the column |
+| is_nullable | YES if column can contain NULL, NO otherwise |
+| data_type | datatype of the column |
+| character_maximum_length | maximum possible length in characters for character types |
+| character_octet_length | maximum possible length in bytes for character types |
+| numeric_precision | for numeric types the number of significant digits of the column |
+| numeric_precision_radix | for numeric types indicates the base used for precision and scale |
+| numeric_scale | for numeric types the number of digits right to decimal point |
+| datetime_precision | for time and timestamp types the number of digits in fractions of second |
+| interval_type | for interval types contains interval specification |
+| interval_precision | for interval types the number of digits in fractions of second |
+| character_set_catalog | for character types the name of the database where the character set is defined |
+| character_set_schema | for character types the name of the schema where the character set is defined |
+| character_set_name | for character types the name of the character set |
+| collation_catalog | name of the database where the collation is defined |
+| collation_schema | name of the schema where the collation is defined |
+| collation_name | name of the collation |
+| domain_catalog | name of database containing the domain of the column (if any) |
+| domain_schema | name of schema containing the domain |
+| domain_name | name of the domain |
+
 ### routine_column_usage
 | Name | Usage |
 |---|---|
@@ -565,6 +594,7 @@
 | routine_catalog | name of database containing the routine |
 | routine_schema | name of schema containing the routine |
 | routine_name | name of the routine |
+| routine_type | type of the routine (PROCEDURE, FUNCTION, etc)
 | module_catalog | ??? |
 | module_schema | ??? |
 | module_name | ??? |
@@ -600,19 +630,19 @@
 | external_language | the language the external function is written in |
 | parameter_style | Stype of the routine's parameters |
 | is_deterministic | YES if the function is deterministic |
-| sql_data_access | ???
+| sql_data_access | NONE - routine does not contain SQL, CONTAINS - routine contains SQL, READS - routine possibly read SQL data, MODIFIES - routine possibly modifies SQL data |
 | is_null_call | if the function returns NULL on any argument is NULL |
-| sql_path | ???
+| sql_path | ??? |
 | schema_level_routine | YES if the routine belongs to a schema |
-| max_dynamic_result_sets | ??? |
-| is_user_defined_cast | ??? |
-| is_implicitly_invocable | ??? |
+| max_dynamic_result_sets | maximum number of dynamic result sets returned by the routine |
+| is_user_defined_cast | YES if the routine is user-specific CAST routine |
+| is_implicitly_invocable | YES if the routine can be implicitly invoked |
 | security_type | INVOKER or DEFINER depending on applied privileges |
 | to_sql_specific_catalog | ??? |
 | to_sql_specific_schema | ??? |
 | to_sql_specific_name | ??? |
 | as_locator | ??? |
-| created | timestamp od creation |
+| created | timestamp of creation |
 | last_altered | timestamp of last modification |
 | new_savepoint_level | ??? |
 | is_udt_dependent | ??? |
@@ -667,6 +697,9 @@
 | maximum_value | maximum value of the sequence |
 | increment | increment of the sequence |
 | cycle_option | YES if the sequence cycles |
+| declared_data_type | user-defined data type (MS only) |
+| declared_data_precision | precision for the user-defined data type |
+| declared_numeric_scale | scale for the user-defined data type |
 
 ### sql_features
 | Name | Usage |
@@ -714,8 +747,8 @@
 | table_catalog | name of database containing the table |
 | table_schema | name of schema containing the table |
 | table_name | name of the table |
-| constraint_type | type of the contstraint |
-| is_deferrable | YES if the contraint is deferrable |
+| constraint_type | type of the constraint |
+| is_deferrable | YES if the constraint is deferrable |
 | initially_deferred | YES if the constraint is deferred by default |
 | enforced | YES if the constraint is enforced |
 | nulls_distinct | for UNIQUE constraint YES if the constraint treats NULLs as distinct |
